@@ -1,0 +1,108 @@
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        background-image: url(/TOE.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        overflow: hidden;
+        height: 100vh;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+
+    .box {
+        height: 100px;
+        width: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: 2px solid rgb(25, 26, 25);
+        cursor: pointer;
+        background-color: #f9f6f6;
+        font-size: 2.5rem;
+        border-radius: 20px;
+        cursor: pointer;
+    }
+
+    .container {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .div {
+        display: flex;
+        justify-content: space-around;
+        /* align-items: center; */
+        gap: 40px;
+    }
+
+    h1 {
+        margin-bottom: 20px;
+        color: rgb(172, 50, 13);
+        letter-spacing: 2px;
+        font-size: 45px;
+        text-shadow: 2px 2px 2px white;
+    }
+
+    .game {
+        width: 360px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+        background: rgba(255, 255, 255, 0.3);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+        border: 2px solid #ee3b05;
+        padding: 10px;
+        border-radius: 15px;
+        height: 360px;
+    }
+
+    .next_div {
+        padding: 20px 30px;
+        font-size: 45px;
+    }
+
+    .next_div .xwin,
+    .owin {
+        font-size: 24px;
+        font-weight: bold;
+        padding: 10px 20px;
+        width: 100%;
+        border-radius: 10px;
+        color: white;
+        text-shadow: 1px 1px 2px black;
+        transition: transform 0.2s, background 0.2s;
+    }
+
+    .btn {
+        padding: 10px 30px;
+        background-color: #24cbe1;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 30px;
+        position: relative;
+        font-weight: bold;
+        left: 25px;
+        top: 50px;
+    }
+
+    .btn:hover {
+        background-color: rgb(222, 225, 231);
+        color: rgb(0, 0, 0);
+        cursor: pointer;
+    }
+
+    .winnerpart {
+        display: flex;
+        font-size: 39px;
+        position: relative;
+        left: 33px;
+        color: red;
+        text-shadow: 2px 2px 2px white;
+    }
+    
