@@ -10,7 +10,7 @@ function winner() {
     let b8 = document.getElementById("box8").textContent
     let b9 = document.getElementById("box9").textContent
     let next_div = document.getElementById("winnerpart")
-
+    
     if (b1 !== "" && b1 === b2 && b2 === b3) {
         document.getElementById("box1").style.backgroundColor = "#89f30e";
         document.getElementById("box2").style.backgroundColor = "#89f30e";
@@ -33,7 +33,7 @@ function winner() {
         document.getElementById("box7").style.backgroundColor = "#89f30e"
         document.getElementById("box8").style.backgroundColor = "#89f30e"
         document.getElementById("box9").style.backgroundColor = "#89f30e"
-          let winner = document.getElementById("box7").innerHTML;
+        let winner = document.getElementById("box7").innerHTML;
         console.log(winner);
         next_div.textContent = `${winner} winner`
         return true
@@ -42,7 +42,7 @@ function winner() {
         document.getElementById("box1").style.backgroundColor = "#89f30e"
         document.getElementById("box4").style.backgroundColor = "#89f30e"
         document.getElementById("box7").style.backgroundColor = "#89f30e"
-          let winner = document.getElementById("box1").innerHTML;
+        let winner = document.getElementById("box1").innerHTML;
         console.log(winner);
         next_div.textContent = `${winner} winner`
         return true
@@ -51,7 +51,7 @@ function winner() {
         document.getElementById("box2").style.backgroundColor = "#89f30e"
         document.getElementById("box5").style.backgroundColor = "#89f30e"
         document.getElementById("box8").style.backgroundColor = "#89f30e"
-          let winner = document.getElementById("box2").innerHTML;
+        let winner = document.getElementById("box2").innerHTML;
         console.log(winner);
         next_div.textContent = `${winner} winner`
         return true
@@ -60,7 +60,7 @@ function winner() {
         document.getElementById("box3").style.backgroundColor = "#89f30e"
         document.getElementById("box6").style.backgroundColor = "#89f30e"
         document.getElementById("box9").style.backgroundColor = "#89f30e"
-          let winner = document.getElementById("box3").innerHTML;
+        let winner = document.getElementById("box3").innerHTML;
         console.log(winner);
         next_div.textContent = `${winner} winner`
         return true
@@ -69,7 +69,7 @@ function winner() {
         document.getElementById("box1").style.backgroundColor = "#89f30e"
         document.getElementById("box5").style.backgroundColor = "#89f30e"
         document.getElementById("box9").style.backgroundColor = "#89f30e"
-          let winner = document.getElementById("box1").innerHTML;
+        let winner = document.getElementById("box1").innerHTML;
         console.log(winner);
         next_div.textContent = `${winner} winner`
         return true
@@ -78,11 +78,16 @@ function winner() {
         document.getElementById("box3").style.backgroundColor = "#89f30e"
         document.getElementById("box5").style.backgroundColor = "#89f30e"
         document.getElementById("box7").style.backgroundColor = "#89f30e"
-          let winner = document.getElementById("box3").innerHTML;
+        let winner = document.getElementById("box3").innerHTML;
         console.log(winner);
         next_div.textContent = `${winner} winner`
         return true
     }
+    else if (b1 !== "" && b2 !== "" && b3 !== "" && b4 !== "" && b5 !== "" && b6 !== "" && b7 !== "" && b8 !== "" && b9 !== "") {
+        next_div.textContent = "match tie"
+
+    }
+
     return false
 }
 
